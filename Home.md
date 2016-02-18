@@ -1,10 +1,8 @@
-__Smart Sinusoids__ is the easiest way to generate a _sine_ or _cosine_ signal in MATLAB. With this library there are almost infinite ways to describe and generate a sinusoid signals. 
-
 # Smart Sinusoids
 
 <img src="http://tiborsimon.io/images/smart-sinusoids/3d.png" width="600" />
 
-The easiest way to generate a sine or cosine signal in MATLAB. With this library there are almost infinite ways to describe and generate a sinusoid signals. 
+__Smart Sinusoids__ is the easiest way to generate a _sine_ or _cosine_ signal in MATLAB. With this library there are almost infinite ways to describe and generate a sinusoid signals. 
 
 <a title="Latest version" href="https://github.com/tiborsimon/smart-sinusoids/releases/latest" target="_blank">
    <img src="https://img.shields.io/badge/version-v1.3.0-green.svg?style=flat" />
